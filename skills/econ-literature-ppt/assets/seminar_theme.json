@@ -1,0 +1,28 @@
+{
+  "name": "clean-economics-seminar",
+  "slide_size": "16:9",
+  "font_profile": "default_yahei_times",
+  "fonts": {
+    "heading_zh": "Microsoft YaHei",
+    "heading_en": "Times New Roman",
+    "body_zh": "Microsoft YaHei",
+    "body_en": "Times New Roman",
+    "fallback": "Arial"
+  },
+  "colors": {
+    "background": "FFFFFF",
+    "text": "1F2937",
+    "muted": "6B7280",
+    "accent": "2563EB",
+    "accent_dark": "1E3A8A",
+    "soft_band": "EFF6FF",
+    "warning": "B45309"
+  },
+  "layout": {
+    "max_bullets": 5,
+    "max_words_per_bullet": 18,
+    "title_font_size": 22,
+    "body_font_size": 18,
+    "footnote_font_size": 9
+  }
+}

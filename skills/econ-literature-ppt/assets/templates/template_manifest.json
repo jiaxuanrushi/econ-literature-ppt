@@ -1,0 +1,23 @@
+{
+  "templates": [
+    {
+      "id": "blue-green-academic",
+      "file": "blue-green-academic.pptx",
+      "description": "White academic template with green title rule, blue section accents, and dense literature-report layouts.",
+      "best_for": "Default graduate economics group meeting reports."
+    },
+    {
+      "id": "deep-teal-seminar",
+      "file": "deep-teal-seminar.pptx",
+      "description": "Dark navy and teal template with strong section dividers and high-contrast result slides.",
+      "best_for": "Formal seminar talks or visually stronger presentations."
+    },
+    {
+      "id": "clean-blue-green",
+      "file": "clean-blue-green.pptx",
+      "description": "Light blue-green template with spacious body layouts and readable figure/table placeholders.",
+      "best_for": "Long literature reading decks with many figures, tables, and formulas."
+    }
+  ],
+  "default_template": "blue-green-academic"
+}

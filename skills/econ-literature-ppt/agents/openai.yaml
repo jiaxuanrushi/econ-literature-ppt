@@ -1,0 +1,4 @@
+interface:
+  display_name: "Econ Literature PPT"
+  short_description: "Create customizable Chinese economics briefs and PPT decks."
+  default_prompt: "Use $econ-literature-ppt to create a Chinese Word literature brief and final PPT from this economics paper PDF, applying my custom font requirements."
